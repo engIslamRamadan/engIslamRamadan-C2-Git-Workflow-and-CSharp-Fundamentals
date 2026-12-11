@@ -16,7 +16,7 @@ if(Basic_Monthly_salary <0)
     isValid = false;
     errorMessage = "Basic salary cannot be negative.";
 }
-else if (Gross_monthly_sales_revenue < 0)
+else if (Gross_monthly_sales_revenue <= 0)
 {
     isValid = false;
     errorMessage = "Gross  sales revenue cannot be negative.";
@@ -33,10 +33,13 @@ else if (Returned_product_value > Gross_monthly_sales_revenue)
     isValid = false;
     errorMessage = "Returned product value cannot exceed gross sales revenue.";
 }
-
-
+else if (Monthly_sales_target < 0)
+{
     isValid = false;
-    errorMessage = "Gross monthly sales revenue cannot be negative.";
+    errorMessage = "Monthly sales target cannot be negative.";
+}
+
+
 
     if (isValid) 
 {
@@ -55,5 +58,6 @@ else if (Returned_product_value > Gross_monthly_sales_revenue)
 }
 else
 {
+    Console.WriteLine("Error: " + errorMessage);
 
 }
