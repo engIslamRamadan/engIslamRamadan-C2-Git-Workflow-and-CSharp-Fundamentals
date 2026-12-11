@@ -70,6 +70,17 @@ else if (Monthly_sales_target < 0)
 
     decimal Original_commission = Net_sales * Commission_rate;
 
+    decimal Return_rate = Returned_product_value / Gross_monthly_sales_revenue*100;
+
+    decimal Commission_deduction = 0m;
+    
+    if(Return_rate>10m)
+    {
+        Commission_deduction = Original_commission * 0.5m;
+    }
+
+    decimal Final_commission = Original_commission - Commission_deduction;
+
     //========== Report ===========
 
     Console.WriteLine("Employee Name: " + Employee_name);
