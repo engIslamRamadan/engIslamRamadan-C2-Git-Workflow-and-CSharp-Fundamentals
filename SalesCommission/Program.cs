@@ -89,6 +89,11 @@ else if (Monthly_sales_target < 0)
     Console.WriteLine("Returned product value: " + Returned_product_value);
     Console.WriteLine("Net sales: " + Net_sales);
     Console.WriteLine("Target achievement: " + Target_achievement);
+    Console.WriteLine("Return rate: " + Return_rate);
+    Console.WriteLine("Commission rate: " + Commission_rate);
+    Console.WriteLine("Original commission: " + Original_commission);
+    Console.WriteLine("Commission deduction: " + Commission_deduction);
+    Console.WriteLine("Final commission: " + Final_commission);
 
 }
 else
