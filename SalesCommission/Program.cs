@@ -18,6 +18,27 @@ if (isValid)
     decimal Net_sales = Gross_monthly_sales_revenue - Returned_product_value;
 
     decimal Target_achievement = (Net_sales / Monthly_sales_target) * 100;
+    
+    decimal Commission_rate = 0m;
+    if(Target_achievement < 50) 
+    {
+        Commission_rate = 0.0m;
+
+    }
+    else if(Target_achievement >= 50 && Target_achievement < 100)
+    {
+        Commission_rate = 0.02m;
+    }
+    else if(Target_achievement>= 100 && Target_achievement < 150)
+    {
+        Commission_rate = 0.05m;
+    }   
+    else if (Target_achievement >= 150)
+    {
+        Commission_rate = 0.08m;
+    }
+
+    decimal Original_commission = Net_sales * Commission_rate;
 
     //========== Report ===========
 
