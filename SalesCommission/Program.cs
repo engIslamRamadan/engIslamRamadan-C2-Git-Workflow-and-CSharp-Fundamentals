@@ -17,7 +17,7 @@ if (isValid)
 
     decimal Net_sales = Gross_monthly_sales_revenue - Returned_product_value;
 
-
+    decimal Target_achievement = (Net_sales / Monthly_sales_target) * 100;
 
     //========== Report ===========
 
