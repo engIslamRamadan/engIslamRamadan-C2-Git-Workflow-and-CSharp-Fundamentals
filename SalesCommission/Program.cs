@@ -85,7 +85,10 @@ else if (Monthly_sales_target < 0)
     Console.WriteLine("========== Sales Report ==========");
     Console.WriteLine("Employee Name: " + Employee_name);
     Console.WriteLine("Basic salary: " + Basic_Monthly_salary);
-
+    Console.WriteLine("Gross sales revenue: " + Gross_monthly_sales_revenue);
+    Console.WriteLine("Returned product value: " + Returned_product_value);
+    Console.WriteLine("Net sales: " + Net_sales);
+    Console.WriteLine("Target achievement: " + Target_achievement);
 
 }
 else
