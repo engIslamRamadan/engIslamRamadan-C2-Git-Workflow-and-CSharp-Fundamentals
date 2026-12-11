@@ -82,9 +82,9 @@ else if (Monthly_sales_target < 0)
     decimal Final_commission = Original_commission - Commission_deduction;
 
     //========== Report ===========
-
+    Console.WriteLine("========== Sales Report ==========");
     Console.WriteLine("Employee Name: " + Employee_name);
-    Console.WriteLine("Net Sales: " + Net_sales);
+    Console.WriteLine("Basic salary: " + Basic_Monthly_salary);
 
 
 }
