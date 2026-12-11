@@ -1,10 +1,8 @@
-﻿namespace SalesCommission
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
-    }
-}
+﻿// ========== EMPLOYEE DATA ==========
+string Employee_name = "Mona Adel";
+decimal Basic_Monthly_salary = 8000m;
+decimal Gross_monthly_sales_revenue = 210000m;
+decimal Returned_product_value = 6000m;
+decimal Monthly_sales_target = 120000m;
+
+
