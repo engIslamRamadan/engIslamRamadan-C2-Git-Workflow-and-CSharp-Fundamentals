@@ -11,7 +11,37 @@ decimal Monthly_sales_target = 120000m;
 bool isValid = true;
 string errorMessage = "";
 
-if (isValid) 
+if(Basic_Monthly_salary <0)
+{
+    isValid = false;
+    errorMessage = "Basic salary cannot be negative.";
+}
+else if (Gross_monthly_sales_revenue <= 0)
+{
+    isValid = false;
+    errorMessage = "Gross  sales revenue cannot be negative.";
+
+}
+else if(Returned_product_value < 0)
+{
+    isValid = false;
+    errorMessage = "Returned product value cannot be negative.";
+}
+else if (Returned_product_value > Gross_monthly_sales_revenue)
+{
+
+    isValid = false;
+    errorMessage = "Returned product value cannot exceed gross sales revenue.";
+}
+else if (Monthly_sales_target < 0)
+{
+    isValid = false;
+    errorMessage = "Monthly sales target cannot be negative.";
+}
+
+
+
+    if (isValid) 
 {
     //========== Calculation ===========
 
@@ -28,5 +58,6 @@ if (isValid)
 }
 else
 {
+    Console.WriteLine("Error: " + errorMessage);
 
 }
