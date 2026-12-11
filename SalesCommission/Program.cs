@@ -6,3 +6,27 @@ decimal Returned_product_value = 6000m;
 decimal Monthly_sales_target = 120000m;
 
 
+//========== Validation ===========
+
+bool isValid = true;
+string errorMessage = "";
+
+if (isValid) 
+{
+    //========== Calculation ===========
+
+    decimal Net_sales = Gross_monthly_sales_revenue - Returned_product_value;
+
+
+
+    //========== Report ===========
+
+    Console.WriteLine("Employee Name: " + Employee_name);
+    Console.WriteLine("Net Sales: " + Net_sales);
+
+
+}
+else
+{
+
+}
