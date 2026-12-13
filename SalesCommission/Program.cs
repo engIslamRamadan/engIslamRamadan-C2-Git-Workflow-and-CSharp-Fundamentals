@@ -93,6 +93,19 @@ else if (Monthly_sales_target < 0)
 
     decimal Final_commission = Original_commission - Commission_deduction;
 
+     decimal performance_bonus = 0m;
+    if(Target_achievement >= 150 && Return_rate <=5m)
+    {
+        performance_bonus = 2000m;
+    }
+    else
+    {
+        performance_bonus = 0m; 
+    }
+
+    final_compensaion = Final_commission + performance_bonus+Basic_Monthly_salary ;
+
+
     //========== Report ===========
     Console.WriteLine("========== Sales Report ==========");
     Console.WriteLine("Employee Name: " + Employee_name);
@@ -106,6 +119,9 @@ else if (Monthly_sales_target < 0)
     Console.WriteLine("Original commission: " + Original_commission);
     Console.WriteLine("Commission deduction: " + Commission_deduction);
     Console.WriteLine("Final commission: " + Final_commission);
+    Console.WriteLine("Performance bonus: " + performance_bonus);
+    Console.WriteLine("Final compensation: " + final_compensaion);
+
 
 }
 else
