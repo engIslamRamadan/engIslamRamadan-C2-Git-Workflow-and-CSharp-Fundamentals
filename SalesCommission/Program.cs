@@ -70,7 +70,19 @@ else if (Monthly_sales_target < 0)
 
     decimal Original_commission = Net_sales * Commission_rate;
 
-    decimal Return_rate = Returned_product_value / Gross_monthly_sales_revenue*100;
+    decimal Return_rate = 0m;
+
+    if (Gross_monthly_sales_revenue == 0)
+    {
+        Return_rate = 0m;
+    }
+    else
+    {
+
+     Return_rate = Returned_product_value / Gross_monthly_sales_revenue*100;
+
+    }
+
 
     decimal Commission_deduction = 0m;
     
