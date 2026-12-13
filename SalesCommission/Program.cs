@@ -103,7 +103,7 @@ else if (Monthly_sales_target < 0)
         performance_bonus = 0m; 
     }
 
-    final_compensaion = Final_commission + performance_bonus+Basic_Monthly_salary ;
+     decimal final_compensaion = Final_commission + performance_bonus+Basic_Monthly_salary ;
 
 
     //========== Report ===========
