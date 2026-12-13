@@ -107,7 +107,7 @@ else if (Monthly_sales_target < 0)
 
 
     //========== Report ===========
-    Console.WriteLine("========== MONTHLY COMPENSATION REPORT ==========");
+    Console.WriteLine("========== MONTHLY SALES COMPENSATION REPORT ==========");
     Console.WriteLine("Employee Name: " + Employee_name);
     Console.WriteLine("Basic salary: " + Basic_Monthly_salary);
     Console.WriteLine("Gross sales revenue: " + Gross_monthly_sales_revenue);
