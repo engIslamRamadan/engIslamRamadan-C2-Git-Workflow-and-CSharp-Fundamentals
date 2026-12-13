@@ -110,11 +110,15 @@ if (isValid)
     Console.WriteLine("========== MONTHLY SALES COMPENSATION REPORT ==========");
     Console.WriteLine("Employee Name: " + Employee_name);
     Console.WriteLine("Basic salary: " + Basic_Monthly_salary);
+    Console.WriteLine("-------------------------------------------------");
+
     Console.WriteLine("Gross sales revenue: " + Gross_monthly_sales_revenue);
     Console.WriteLine("Returned product value: " + Returned_product_value);
     Console.WriteLine("Net sales: " + Net_sales);
     Console.WriteLine("Target achievement: " + Target_achievement);
     Console.WriteLine("Return rate: " + Return_rate);
+    Console.WriteLine("-------------------------------------------------");
+
     Console.WriteLine("Commission rate: " + Commission_rate);
     Console.WriteLine("Original commission: " + Original_commission);
     Console.WriteLine("Commission deduction: " + Commission_deduction);
@@ -128,7 +132,7 @@ if (isValid)
     }
     else if (Target_achievement >= 100 && Target_achievement < 150)
     {
-        Console.WriteLine("performance Status : );
+        Console.WriteLine("performance Status : ");
 
     }
 
