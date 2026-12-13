@@ -41,28 +41,28 @@ else if (Monthly_sales_target < 0)
 
 
 
-    if (isValid) 
+if (isValid)
 {
     //========== Calculation ===========
 
     decimal Net_sales = Gross_monthly_sales_revenue - Returned_product_value;
 
     decimal Target_achievement = (Net_sales / Monthly_sales_target) * 100;
-    
+
     decimal Commission_rate = 0m;
-    if(Target_achievement < 50) 
+    if (Target_achievement < 50)
     {
         Commission_rate = 0.0m;
 
     }
-    else if(Target_achievement >= 50 && Target_achievement < 100)
+    else if (Target_achievement >= 50 && Target_achievement < 100)
     {
         Commission_rate = 0.02m;
     }
-    else if(Target_achievement>= 100 && Target_achievement < 150)
+    else if (Target_achievement >= 100 && Target_achievement < 150)
     {
         Commission_rate = 0.05m;
-    }   
+    }
     else if (Target_achievement >= 150)
     {
         Commission_rate = 0.08m;
@@ -79,31 +79,31 @@ else if (Monthly_sales_target < 0)
     else
     {
 
-     Return_rate = Returned_product_value / Gross_monthly_sales_revenue*100;
+        Return_rate = Returned_product_value / Gross_monthly_sales_revenue * 100;
 
     }
 
 
     decimal Commission_deduction = 0m;
-    
-    if(Return_rate>10m)
+
+    if (Return_rate > 10m)
     {
         Commission_deduction = Original_commission * 0.5m;
     }
 
     decimal Final_commission = Original_commission - Commission_deduction;
 
-     decimal performance_bonus = 0m;
-    if(Target_achievement >= 150 && Return_rate <=5m)
+    decimal performance_bonus = 0m;
+    if (Target_achievement >= 150 && Return_rate <= 5m)
     {
         performance_bonus = 2000m;
     }
     else
     {
-        performance_bonus = 0m; 
+        performance_bonus = 0m;
     }
 
-     decimal final_compensaion = Final_commission + performance_bonus+Basic_Monthly_salary ;
+    decimal final_compensaion = Final_commission + performance_bonus + Basic_Monthly_salary;
 
 
     //========== Report ===========
@@ -121,7 +121,25 @@ else if (Monthly_sales_target < 0)
     Console.WriteLine("Final commission: " + Final_commission);
     Console.WriteLine("Performance bonus: " + performance_bonus);
     Console.WriteLine("Final compensation: " + final_compensaion);
+   Console.WriteLine("-------------------------------------------------");
+    if (Target_achievement >= 150)
+    {
+        Console.WriteLine("performance Status : Outstanding");
+    }
+    else if (Target_achievement >= 100 && Target_achievement < 150)
+    {
+        Console.WriteLine("performance Status : );
 
+    }
+
+    else if (Target_achievement >= 50 && Target_achievement < 100) 
+    {
+      Console.WriteLine("performance Status : Below Target");
+
+    }else
+    {
+        Console.WriteLine("performance Status : Needs Improvement");
+    }
 
 }
 else
